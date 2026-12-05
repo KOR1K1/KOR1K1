@@ -1,14 +1,10 @@
 {
   "schema": 2,
   "user": "KOR1K1",
-  "generatedAt": "2026-12-04T04:18:24.809Z",
-  "from": "2025-12-05",
-  "to": "2026-12-04",
+  "generatedAt": "2026-12-05T11:58:21.151Z",
+  "from": "2025-12-06",
+  "to": "2026-12-05",
   "days": [
-    {
-      "date": "2025-12-05",
-      "count": 0
-    },
     {
       "date": "2025-12-06",
       "count": 0
@@ -1463,12 +1459,16 @@
     },
     {
       "date": "2026-12-04",
-      "count": 13
+      "count": 23
+    },
+    {
+      "date": "2026-12-05",
+      "count": 0
     }
   ],
   "totals": {
-    "contributions": 3056,
-    "private": 2931,
+    "contributions": 3066,
+    "private": 2941,
     "commits": 94,
     "prs": 9,
     "issues": 16,
@@ -1569,7 +1569,7 @@
       "owner": "KOR1K1",
       "url": "https://github.com/KOR1K1/windows-terminal-cursor-trail",
       "lang": "C++",
-      "stars": 5,
+      "stars": 6,
       "fork": true,
       "upstream": "microsoft/terminal",
       "description": "Windows Terminal fork with an animated cursor trail (cursor smear, motion blur) like kitty, Ghostty and Neovide. Exposes the cursor to custom HLSL pixel shaders. Refresh-rate independent, zero idle GPU.",
@@ -1603,7 +1603,7 @@
       "owner": "jkcoxson",
       "url": "https://github.com/jkcoxson/idevice",
       "lang": "Rust",
-      "stars": 611,
+      "stars": 614,
       "fork": false,
       "upstream": null,
       "description": "A library to interact with services exposed by iOS",
