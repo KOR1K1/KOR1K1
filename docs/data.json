@@ -1,14 +1,10 @@
 {
   "schema": 2,
   "user": "KOR1K1",
-  "generatedAt": "2026-12-07T13:27:47.967Z",
-  "from": "2025-12-08",
-  "to": "2026-12-07",
+  "generatedAt": "2026-12-08T14:27:45.933Z",
+  "from": "2025-12-09",
+  "to": "2026-12-08",
   "days": [
-    {
-      "date": "2025-12-08",
-      "count": 0
-    },
     {
       "date": "2025-12-09",
       "count": 0
@@ -1464,6 +1460,10 @@
     {
       "date": "2026-12-07",
       "count": 2
+    },
+    {
+      "date": "2026-12-08",
+      "count": 0
     }
   ],
   "totals": {
@@ -1583,7 +1583,7 @@
       "owner": "face-hh",
       "url": "https://github.com/face-hh/griddycode",
       "lang": "Lua",
-      "stars": 2213,
+      "stars": 2214,
       "fork": false,
       "upstream": null,
       "description": "A code editor made with Godot. Code has never been more lit!",
@@ -1603,7 +1603,7 @@
       "owner": "jkcoxson",
       "url": "https://github.com/jkcoxson/idevice",
       "lang": "Rust",
-      "stars": 619,
+      "stars": 621,
       "fork": false,
       "upstream": null,
       "description": "A library to interact with services exposed by iOS",
