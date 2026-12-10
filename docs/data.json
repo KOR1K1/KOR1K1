@@ -1,14 +1,10 @@
 {
   "schema": 2,
   "user": "KOR1K1",
-  "generatedAt": "2026-12-09T16:46:02.759Z",
-  "from": "2025-12-10",
-  "to": "2026-12-09",
+  "generatedAt": "2026-12-10T18:12:52.792Z",
+  "from": "2025-12-11",
+  "to": "2026-12-10",
   "days": [
-    {
-      "date": "2025-12-10",
-      "count": 0
-    },
     {
       "date": "2025-12-11",
       "count": 0
@@ -1463,15 +1459,19 @@
     },
     {
       "date": "2026-12-09",
-      "count": 17
+      "count": 18
+    },
+    {
+      "date": "2026-12-10",
+      "count": 26
     }
   ],
   "totals": {
-    "contributions": 3094,
-    "private": 2968,
+    "contributions": 3121,
+    "private": 2994,
     "commits": 94,
     "prs": 9,
-    "issues": 17,
+    "issues": 18,
     "stars": 11
   },
   "projects": [
@@ -1603,7 +1603,7 @@
       "owner": "jkcoxson",
       "url": "https://github.com/jkcoxson/idevice",
       "lang": "Rust",
-      "stars": 622,
+      "stars": 624,
       "fork": false,
       "upstream": null,
       "description": "A library to interact with services exposed by iOS",
