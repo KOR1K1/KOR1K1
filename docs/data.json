@@ -1,14 +1,10 @@
 {
   "schema": 2,
   "user": "KOR1K1",
-  "generatedAt": "2026-12-11T19:35:46.382Z",
-  "from": "2025-12-12",
-  "to": "2026-12-11",
+  "generatedAt": "2026-12-12T18:15:03.478Z",
+  "from": "2025-12-13",
+  "to": "2026-12-12",
   "days": [
-    {
-      "date": "2025-12-12",
-      "count": 0
-    },
     {
       "date": "2025-12-13",
       "count": 0
@@ -1463,14 +1459,18 @@
     },
     {
       "date": "2026-12-11",
-      "count": 2
+      "count": 3
+    },
+    {
+      "date": "2026-12-12",
+      "count": 10
     }
   ],
   "totals": {
-    "contributions": 3123,
-    "private": 2996,
-    "commits": 94,
-    "prs": 9,
+    "contributions": 3134,
+    "private": 3004,
+    "commits": 95,
+    "prs": 10,
     "issues": 18,
     "stars": 11
   },
@@ -1579,6 +1579,24 @@
       "prs": []
     },
     {
+      "name": "iDroid",
+      "owner": "tiann",
+      "url": "https://github.com/tiann/iDroid",
+      "lang": "C++",
+      "stars": 9796,
+      "fork": false,
+      "upstream": null,
+      "description": "Open an app. You're in iOS.",
+      "commits": {},
+      "prs": [
+        {
+          "date": "2026-12-11",
+          "title": "kernel: map a fat Mach-O's arm64 slice",
+          "state": "MERGED"
+        }
+      ]
+    },
+    {
       "name": "griddycode",
       "owner": "face-hh",
       "url": "https://github.com/face-hh/griddycode",
@@ -1603,7 +1621,7 @@
       "owner": "jkcoxson",
       "url": "https://github.com/jkcoxson/idevice",
       "lang": "Rust",
-      "stars": 625,
+      "stars": 627,
       "fork": false,
       "upstream": null,
       "description": "A library to interact with services exposed by iOS",
