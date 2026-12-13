@@ -1,14 +1,10 @@
 {
   "schema": 2,
   "user": "KOR1K1",
-  "generatedAt": "2026-12-12T18:15:03.478Z",
-  "from": "2025-12-13",
-  "to": "2026-12-12",
+  "generatedAt": "2026-12-13T17:44:21.155Z",
+  "from": "2025-12-14",
+  "to": "2026-12-13",
   "days": [
-    {
-      "date": "2025-12-13",
-      "count": 0
-    },
     {
       "date": "2025-12-14",
       "count": 0
@@ -1464,11 +1460,15 @@
     {
       "date": "2026-12-12",
       "count": 10
+    },
+    {
+      "date": "2026-12-13",
+      "count": 8
     }
   ],
   "totals": {
-    "contributions": 3134,
-    "private": 3004,
+    "contributions": 3142,
+    "private": 3012,
     "commits": 95,
     "prs": 10,
     "issues": 18,
@@ -1583,7 +1583,7 @@
       "owner": "tiann",
       "url": "https://github.com/tiann/iDroid",
       "lang": "C++",
-      "stars": 9796,
+      "stars": 11272,
       "fork": false,
       "upstream": null,
       "description": "Open an app. You're in iOS.",
