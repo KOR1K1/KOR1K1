@@ -1,14 +1,10 @@
 {
   "schema": 2,
   "user": "KOR1K1",
-  "generatedAt": "2026-12-14T19:17:16.759Z",
-  "from": "2025-12-15",
-  "to": "2026-12-14",
+  "generatedAt": "2026-12-15T23:08:08.753Z",
+  "from": "2025-12-16",
+  "to": "2026-12-15",
   "days": [
-    {
-      "date": "2025-12-15",
-      "count": 0
-    },
     {
       "date": "2025-12-16",
       "count": 0
@@ -1464,6 +1460,10 @@
     {
       "date": "2026-12-14",
       "count": 5
+    },
+    {
+      "date": "2026-12-15",
+      "count": 0
     }
   ],
   "totals": {
@@ -1583,7 +1583,7 @@
       "owner": "tiann",
       "url": "https://github.com/tiann/iDroid",
       "lang": "C++",
-      "stars": 12846,
+      "stars": 13935,
       "fork": false,
       "upstream": null,
       "description": "Open an app. You're in iOS.",
@@ -1621,7 +1621,7 @@
       "owner": "jkcoxson",
       "url": "https://github.com/jkcoxson/idevice",
       "lang": "Rust",
-      "stars": 629,
+      "stars": 633,
       "fork": false,
       "upstream": null,
       "description": "A library to interact with services exposed by iOS",
