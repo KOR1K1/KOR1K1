@@ -1,14 +1,10 @@
 {
   "schema": 2,
   "user": "KOR1K1",
-  "generatedAt": "2026-12-15T23:08:08.753Z",
-  "from": "2025-12-16",
-  "to": "2026-12-15",
+  "generatedAt": "2026-12-16T14:24:42.346Z",
+  "from": "2025-12-17",
+  "to": "2026-12-16",
   "days": [
-    {
-      "date": "2025-12-16",
-      "count": 0
-    },
     {
       "date": "2025-12-17",
       "count": 0
@@ -1464,6 +1460,10 @@
     {
       "date": "2026-12-15",
       "count": 0
+    },
+    {
+      "date": "2026-12-16",
+      "count": 0
     }
   ],
   "totals": {
@@ -1583,7 +1583,7 @@
       "owner": "tiann",
       "url": "https://github.com/tiann/iDroid",
       "lang": "C++",
-      "stars": 13935,
+      "stars": 14512,
       "fork": false,
       "upstream": null,
       "description": "Open an app. You're in iOS.",
@@ -1601,7 +1601,7 @@
       "owner": "face-hh",
       "url": "https://github.com/face-hh/griddycode",
       "lang": "Lua",
-      "stars": 2215,
+      "stars": 2214,
       "fork": false,
       "upstream": null,
       "description": "A code editor made with Godot. Code has never been more lit!",
@@ -1621,7 +1621,7 @@
       "owner": "jkcoxson",
       "url": "https://github.com/jkcoxson/idevice",
       "lang": "Rust",
-      "stars": 633,
+      "stars": 635,
       "fork": false,
       "upstream": null,
       "description": "A library to interact with services exposed by iOS",
