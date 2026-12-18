@@ -1,14 +1,10 @@
 {
   "schema": 2,
   "user": "KOR1K1",
-  "generatedAt": "2026-12-17T09:51:36.351Z",
-  "from": "2025-12-18",
-  "to": "2026-12-17",
+  "generatedAt": "2026-12-18T09:37:27.403Z",
+  "from": "2025-12-19",
+  "to": "2026-12-18",
   "days": [
-    {
-      "date": "2025-12-18",
-      "count": 0
-    },
     {
       "date": "2025-12-19",
       "count": 0
@@ -1464,6 +1460,10 @@
     {
       "date": "2026-12-17",
       "count": 10
+    },
+    {
+      "date": "2026-12-18",
+      "count": 0
     }
   ],
   "totals": {
@@ -1472,7 +1472,7 @@
     "commits": 95,
     "prs": 10,
     "issues": 18,
-    "stars": 11
+    "stars": 10
   },
   "projects": [
     {
@@ -1496,7 +1496,7 @@
       "owner": "KOR1K1",
       "url": "https://github.com/KOR1K1/CryptoBotContest",
       "lang": "TypeScript",
-      "stars": 6,
+      "stars": 5,
       "fork": false,
       "upstream": null,
       "description": "🏆 #1 Winner ($2,500) of Telegram @CryptoBot Backend Contest. Production-ready, high-concurrency digital asset auction system. Features immutable financial ledger, race-condition protection (MongoDB TX & Redis locks) and real-time WebSockets.",
@@ -1583,7 +1583,7 @@
       "owner": "tiann",
       "url": "https://github.com/tiann/iDroid",
       "lang": "C++",
-      "stars": 15025,
+      "stars": 15855,
       "fork": false,
       "upstream": null,
       "description": "Open an app. You're in iOS.",
@@ -1621,7 +1621,7 @@
       "owner": "jkcoxson",
       "url": "https://github.com/jkcoxson/idevice",
       "lang": "Rust",
-      "stars": 637,
+      "stars": 638,
       "fork": false,
       "upstream": null,
       "description": "A library to interact with services exposed by iOS",
