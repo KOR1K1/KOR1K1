@@ -1,14 +1,10 @@
 {
   "schema": 2,
   "user": "KOR1K1",
-  "generatedAt": "2026-12-21T10:36:12.582Z",
-  "from": "2025-12-22",
-  "to": "2026-12-21",
+  "generatedAt": "2026-12-22T10:15:16.352Z",
+  "from": "2025-12-23",
+  "to": "2026-12-22",
   "days": [
-    {
-      "date": "2025-12-22",
-      "count": 0
-    },
     {
       "date": "2025-12-23",
       "count": 0
@@ -1463,14 +1459,18 @@
     },
     {
       "date": "2026-12-21",
-      "count": 0
+      "count": 1
+    },
+    {
+      "date": "2026-12-22",
+      "count": 1
     }
   ],
   "totals": {
-    "contributions": 3157,
+    "contributions": 3159,
     "private": 3027,
     "commits": 95,
-    "prs": 10,
+    "prs": 11,
     "issues": 18,
     "stars": 10
   },
@@ -1579,11 +1579,31 @@
       "prs": []
     },
     {
+      "name": "exteraGram",
+      "owner": "exteraSquad",
+      "url": "https://github.com/exteraSquad/exteraGram",
+      "lang": "Java",
+      "stars": 2080,
+      "fork": false,
+      "upstream": null,
+      "description": "Telegram client based on Android sources with new features",
+      "commits": {
+        "2026-12-21": 6
+      },
+      "prs": [
+        {
+          "date": "2026-12-21",
+          "title": "fix: reset chat scale when PhotoViewer closes during open animation",
+          "state": "OPEN"
+        }
+      ]
+    },
+    {
       "name": "iDroid",
       "owner": "tiann",
       "url": "https://github.com/tiann/iDroid",
       "lang": "C++",
-      "stars": 17993,
+      "stars": 18482,
       "fork": false,
       "upstream": null,
       "description": "Open an app. You're in iOS.",
@@ -1621,7 +1641,7 @@
       "owner": "jkcoxson",
       "url": "https://github.com/jkcoxson/idevice",
       "lang": "Rust",
-      "stars": 642,
+      "stars": 646,
       "fork": false,
       "upstream": null,
       "description": "A library to interact with services exposed by iOS",
