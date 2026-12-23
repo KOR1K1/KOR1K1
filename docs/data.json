@@ -1,14 +1,10 @@
 {
   "schema": 2,
   "user": "KOR1K1",
-  "generatedAt": "2026-12-22T10:15:16.352Z",
-  "from": "2025-12-23",
-  "to": "2026-12-22",
+  "generatedAt": "2026-12-23T10:00:26.645Z",
+  "from": "2025-12-24",
+  "to": "2026-12-23",
   "days": [
-    {
-      "date": "2025-12-23",
-      "count": 0
-    },
     {
       "date": "2025-12-24",
       "count": 0
@@ -1464,6 +1460,10 @@
     {
       "date": "2026-12-22",
       "count": 1
+    },
+    {
+      "date": "2026-12-23",
+      "count": 0
     }
   ],
   "totals": {
@@ -1583,7 +1583,7 @@
       "owner": "exteraSquad",
       "url": "https://github.com/exteraSquad/exteraGram",
       "lang": "Java",
-      "stars": 2080,
+      "stars": 2084,
       "fork": false,
       "upstream": null,
       "description": "Telegram client based on Android sources with new features",
@@ -1603,10 +1603,10 @@
       "owner": "tiann",
       "url": "https://github.com/tiann/iDroid",
       "lang": "C++",
-      "stars": 18482,
+      "stars": 19441,
       "fork": false,
       "upstream": null,
-      "description": "Open an app. You're in iOS.",
+      "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
       "commits": {},
       "prs": [
         {
@@ -1621,7 +1621,7 @@
       "owner": "face-hh",
       "url": "https://github.com/face-hh/griddycode",
       "lang": "Lua",
-      "stars": 2215,
+      "stars": 2216,
       "fork": false,
       "upstream": null,
       "description": "A code editor made with Godot. Code has never been more lit!",
@@ -1641,7 +1641,7 @@
       "owner": "jkcoxson",
       "url": "https://github.com/jkcoxson/idevice",
       "lang": "Rust",
-      "stars": 646,
+      "stars": 647,
       "fork": false,
       "upstream": null,
       "description": "A library to interact with services exposed by iOS",
