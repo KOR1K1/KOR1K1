@@ -1,14 +1,10 @@
 {
   "schema": 2,
   "user": "KOR1K1",
-  "generatedAt": "2026-12-23T10:00:26.645Z",
-  "from": "2025-12-24",
-  "to": "2026-12-23",
+  "generatedAt": "2026-12-24T10:24:38.711Z",
+  "from": "2025-12-25",
+  "to": "2026-12-24",
   "days": [
-    {
-      "date": "2025-12-24",
-      "count": 0
-    },
     {
       "date": "2025-12-25",
       "count": 6
@@ -1464,6 +1460,10 @@
     {
       "date": "2026-12-23",
       "count": 0
+    },
+    {
+      "date": "2026-12-24",
+      "count": 0
     }
   ],
   "totals": {
@@ -1583,7 +1583,7 @@
       "owner": "exteraSquad",
       "url": "https://github.com/exteraSquad/exteraGram",
       "lang": "Java",
-      "stars": 2084,
+      "stars": 2088,
       "fork": false,
       "upstream": null,
       "description": "Telegram client based on Android sources with new features",
@@ -1603,7 +1603,7 @@
       "owner": "tiann",
       "url": "https://github.com/tiann/iDroid",
       "lang": "C++",
-      "stars": 19441,
+      "stars": 20316,
       "fork": false,
       "upstream": null,
       "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
