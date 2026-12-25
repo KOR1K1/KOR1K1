@@ -1,14 +1,10 @@
 {
   "schema": 2,
   "user": "KOR1K1",
-  "generatedAt": "2026-12-24T10:24:38.711Z",
-  "from": "2025-12-25",
-  "to": "2026-12-24",
+  "generatedAt": "2026-12-25T10:34:14.000Z",
+  "from": "2025-12-26",
+  "to": "2026-12-25",
   "days": [
-    {
-      "date": "2025-12-25",
-      "count": 6
-    },
     {
       "date": "2025-12-26",
       "count": 0
@@ -1464,11 +1460,15 @@
     {
       "date": "2026-12-24",
       "count": 0
+    },
+    {
+      "date": "2026-12-25",
+      "count": 0
     }
   ],
   "totals": {
-    "contributions": 3159,
-    "private": 3027,
+    "contributions": 3153,
+    "private": 3021,
     "commits": 95,
     "prs": 11,
     "issues": 18,
@@ -1583,7 +1583,7 @@
       "owner": "exteraSquad",
       "url": "https://github.com/exteraSquad/exteraGram",
       "lang": "Java",
-      "stars": 2088,
+      "stars": 2096,
       "fork": false,
       "upstream": null,
       "description": "Telegram client based on Android sources with new features",
@@ -1603,7 +1603,7 @@
       "owner": "tiann",
       "url": "https://github.com/tiann/iDroid",
       "lang": "C++",
-      "stars": 20316,
+      "stars": 20858,
       "fork": false,
       "upstream": null,
       "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
@@ -1641,7 +1641,7 @@
       "owner": "jkcoxson",
       "url": "https://github.com/jkcoxson/idevice",
       "lang": "Rust",
-      "stars": 647,
+      "stars": 653,
       "fork": false,
       "upstream": null,
       "description": "A library to interact with services exposed by iOS",
